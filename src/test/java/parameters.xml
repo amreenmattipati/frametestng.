@@ -1,0 +1,17 @@
+
+<suite name = "parameters">
+    <parameter name="username" value="standard_user"></parameter>
+    <parameter name="password" value="secret_sauce"></parameter>
+    <test name = "validlogintest">
+        <classes>
+            <class name = "ParametersTest">
+            <methods>
+                <include name = "validlogintest"/>
+
+            </methods>
+            </class>
+
+
+        </classes>
+    </test>
+</suite>

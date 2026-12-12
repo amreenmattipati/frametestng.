@@ -1,0 +1,29 @@
+<suite name = "groups">
+    <test name = "test1">
+        <groups>
+            <define name ="dailyBuild">
+                <include name ="sanity"></include>
+
+            </define>
+            <define name ="weeklyBuild">
+                <include name ="functional"></include>
+            </define>
+            <run>
+                <include name ="smoke"></include>
+                <exclude name ="sanity"></exclude>
+                <include name = "dailyBuild"></include>// metagroups
+                <include name = "all"></include> // partialgroups
+
+            </run>
+        </groups>
+
+        <classes>
+            <class name ="Groups"></class>
+            <class name ="Groups2"></class>
+
+
+
+
+        </classes>
+    </test>
+</suite>
